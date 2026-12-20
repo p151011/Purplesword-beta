@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="purplesoul"
+version="1.0.0"
+displayName="Purple Soul"
+authors="PurpleSoul Team"
+description='''A mysterious purple sword for Minecraft 1.20.1.'''
+[[dependencies.purplesoul]]
+modId="forge"
+mandatory=true
+versionRange="[47.0.0,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.purplesoul]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
